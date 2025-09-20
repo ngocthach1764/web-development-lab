@@ -1,0 +1,71 @@
+.container {
+    padding: 20px;
+    background-color: gray;
+    width: 750px;
+}
+
+.header {
+    width: 750px;               
+    height: 50px;              
+    display: flex;            
+    align-items: center;                
+    background-color: bisque; 
+}
+
+.adjheader {
+    width: 500px
+}
+
+.form {
+    width: 100px;
+}
+
+a {
+    color: blue;
+}
+
+.options {
+    width: 750px;
+    background-color: orange;
+}
+
+.options a {
+    display: inline-block;  
+    margin-right: 30px;                
+    font-weight: bold;
+}
+
+.content {
+    display: flex;
+}
+
+.col1 {
+    width: 120px;
+}
+
+.col1 img {
+    width: 100%;
+    height: 100%;
+}
+
+.col2 {
+    width: 380px;
+    padding: 10px;
+    background-color: green;
+}
+
+.col3 {
+    width: 210px;
+    padding: 10px;
+    background-color: violet;
+}
+
+.footer {
+    width: 750px;
+    background-color: yellow;
+}
+
+.footer h3 {
+    margin: 0;
+    padding: 0;
+}
