@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.my-page {
+    font-family: Monaco, monospace;
+    width: 800px;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: gray;
+    height: 50px;
+    padding-left: 10px;
+    line-height: 50px;
+}
+
+.menu {
+    background-color: blue;
+    height: 50px;
+    padding-left: 60px;
+    line-height: 50px;
+}
+
+.menu a {
+    color: white;
+    margin-right: 20px;
+}
+
+.content {
+    display: flex;
+}
+
+
+.col1 {
+    width: 250px;
+}
+
+.col2 {
+    width: 550px;
+}
+
+.row1_col1 {
+    height: 150px;
+    background-color: yellow;
+    padding-left: 20px;
+}
+
+.row2_col1 {
+    height: 150px;
+    background-color: grey;
+    padding-left: 20px;
+}
+
+.row1_col1 ul, .row2_col1 ul {
+    list-style-position: inside;
+}
+
+.col1 a {
+    color: blue;
+}
+
+.row3_col2 {
+    padding: 30px 10px;
+    text-align: justify;
+}
+
+.row4_col2 {
+    height: 128px;
+    display: flex;
+}
+
+.row4_col2 > div {
+    width: 50%;
+    text-align: justify;
+    padding: 30px 10px;
+}
+
+.footer {
+    background-color: darkblue;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+}

@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    padding: 0 20px;
+}
+
+.logo {
+    width: 300px;
+    height: 60px;
+    border: 5px solid red;
+    border-radius: 15px;
+}
+
+.fontAbout {
+    font-family: Georgia, serif;
+    color: brown;
+    text-shadow: 5px 3px 0 blue;
+}
+
+.fontI{
+    font-size: 60px;
+}
+
+.fontsize {
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: rgb(214, 75, 75)
+}
+
+.colorBlue {
+    color: blue;
+}
+
+.colorRed {
+    color: red;
+}
+
+table, th, td {
+    border: 1px solid gray;
+    border-collapse: collapse;
+    padding: 5px;
+    text-align: center;
+}
+
+.fontTwitter {
+    font-weight: bold;
+    color: rgb(13, 118, 118); 
+    text-shadow: 2px 2px 8px black;
+    -webkit-text-stroke: 0.5px rgb(13, 118, 118);
+    text-decoration: none;
+}
