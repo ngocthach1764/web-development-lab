@@ -1,0 +1,764 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 1300px;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+.color-gray {
+  color: gray;
+}
+
+.color-yellow {
+  color: rgb(245, 188, 18);
+  font-weight: bold;
+}
+
+.highlight-blue {
+  background-color: rgb(2, 35, 102);
+  color: white;
+  padding: 2px;
+  font-size: 12px;
+}
+
+.highlight-yellow {
+  background-color: rgb(245, 188, 18);
+  color: white;
+  padding: 2px;
+}
+
+.highlight-red {
+  background-color: rgb(240, 30, 30);
+  color: white;
+  padding: 2px;
+}
+
+.font-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.font-15px {
+  font-size: 15px;
+}
+
+.font-14px {
+  font-size: 14px;
+}
+
+.font-13px {
+  font-size: 13px;
+}
+
+.font-18px {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.font-25px {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.align-center {
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+hr {
+  border: none;
+  border-bottom: 3px solid black;
+}
+
+.my-page {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/*********************HEADER*******************/
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/***TOP BAR***/
+.topbar {
+  display: flex;
+  font-size: 12px;
+  line-height: 1.5em;
+  padding: 0 10px;
+}
+
+.topbar-col1 {
+  width: 60%;
+}
+
+.topbar-col2 {
+  width: 30%
+}
+
+.topbar-col3 {
+  text-align: right;
+  width: 20%;
+}
+
+.topbar-col1>span:not(:last-child),
+.topbar-col2>span:not(:last-child),
+.topbar-col3>i:not(:last-child) {
+  margin-right: 10px;
+}
+
+/***NAVBAR***/
+.navbar {
+  display: flex;
+  background-color: rgb(2, 35, 102);
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  align-items: center;
+  padding: 10px;
+}
+
+.navbar-col1 {
+  width: 20%;
+}
+
+.navbar-col2 {
+  display: flex;
+  width: 60%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-col2 a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-col2 a:hover {
+  color: rgb(255, 215, 0);
+}
+
+.navbar-col3 {
+  width: 20%;
+  text-align: right;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/***MOBILE-NAV***/
+.mobile-nav {
+  display: none;
+  background-color: rgb(2, 35, 102);
+  color: white;
+  font-size: 13px;
+  padding: 10px 20px;
+  font-weight: bold;
+  position: relative;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.menu-toggle {
+  cursor: pointer;
+  background: none;
+  outline: none;
+  border: none;
+  color: white;
+}
+
+/***OVERLAY***/
+.overlay {
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: -100%;
+  /*Ẩn tạo hiệu ứng*/
+  background-color: rgb(35, 35, 35);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 15px;
+  transition: left 0.5s ease;
+  z-index: 9;
+  overflow: hidden;
+}
+
+.overlay.show {
+  left: 0;
+}
+
+.overlay a {
+  color: white;
+  text-decoration: none;
+}
+
+.overlay a:hover {
+  color: rgb(255, 215, 0);
+}
+
+/*********************MAIN*******************/
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/***PART1***/
+.part1 {
+  display: flex;
+  font-size: 13px;
+  padding: 0 10px;
+  gap: 20px;
+}
+
+.part1-col1 {
+  width: 30%;
+}
+
+.part1-col2 {
+  width: 50%;
+  text-align: center;
+  font-size: 28px;
+}
+
+.part1-col3 {
+  width: 20%;
+}
+
+.part1-col1,
+.part1-col2,
+.part1-col3 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.part1-col2 img {
+  aspect-ratio: 1/1;
+}
+
+.font-breaking-news {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 3px;
+  padding-bottom: 10px;
+}
+
+.content-politics {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/***PART2***/
+.part2 {
+  display: flex;
+  font-size: 16px;
+  width: 80%;
+  margin: 0 auto;
+  background-color: black;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.part2-col1 {
+  color: white;
+  padding: 10px;
+}
+
+.part2-col2 {
+  padding: 5px 10px 5px 5px;
+}
+
+.part2-col2 div {
+  padding: 5px;
+  background-color: white;
+  color: black;
+  text-align: right;
+}
+
+/***PART3***/
+.part3 {
+  display: flex;
+  font-size: 13px;
+}
+
+.part3-col1 {
+  width: 60%;
+  background-color: rgb(247, 247, 248);
+  display: flex;
+  flex-direction: column;
+}
+
+.part3-col2 {
+  width: 40%;
+  display: flex;
+  font-size: 12px;
+  gap: 20px;
+  padding: 10px;
+}
+
+.part3-col2>div {
+  width: 50%;
+}
+
+.part3-c1-r1 {
+  padding: 10px;
+  position: relative;
+}
+
+.part3-c1-r2 {
+  display: flex;
+  gap: 20px;
+  padding: 0 10px;
+}
+
+.part3-c1-r2>div {
+  width: 50%;
+}
+
+.part3-col2>div,
+.part3-c1-r1,
+.part3-c1-r2>div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.right-part3-c1-r1 {
+  top: 10px;
+  right: 10px;
+  font-size: 13px;
+  position: absolute;
+  background-color: black;
+  color: white;
+  padding: 5px;
+}
+
+/***PART4***/
+.part4 {
+  display: flex;
+  padding: 0 10px;
+  gap: 20px;
+  font-size: 12px;
+}
+
+.part4 span {
+  display: inline-block;
+  margin-bottom: 5px;
+  ;
+}
+
+.part4-col1 img {
+  aspect-ratio: 1/1;
+}
+
+.part4-col1 {
+  width: 75%;
+}
+
+.part4-col2 {
+  width: 25%;
+}
+
+.part4-col1>div:not(:last-child),
+.part4-col2>div:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.part4-c1-r1 {
+  padding-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.part4-c1-r1>div {
+  width: 50%;
+  position: relative;
+}
+
+.part4-c1-r2 {
+  display: flex;
+  gap: 10px;
+}
+
+.part4-c1-r2>div {
+  width: 33.33%;
+  position: relative;
+}
+
+.part4-c1-r1>div>div,
+.part4-c1-r2>div>div {
+  padding: 10px;
+}
+
+.left-bottom {
+  left: 0;
+  bottom: 0;
+  position: absolute;
+  color: white;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0));
+}
+
+.part4-c2-r {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  font-size: 11px;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.part4-c2-r-c1 {
+  width: 70%;
+}
+
+.part4-c2-r-c2 {
+  width: 30%;
+}
+
+/***PART5***/
+.part5 {
+  padding: 0 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.part5-row1 {
+  display: flex;
+  gap: 20px;
+}
+
+.part5-r1-c {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.part5-r1-c>div {
+  width: 50%;
+  font-size: 13px;
+}
+
+.part5-row2 {
+  display: flex;
+  gap: 10px;
+}
+
+.part5-row2>div {
+  width: 20%;
+  font-size: 14px;
+}
+
+.part5-row3 {
+  width: 25%;
+  padding: 20px;
+  margin: 0 auto;
+  color: white;
+  text-align: center;
+}
+
+.part5-row3>div {
+  background-color: black;
+  padding: 10px;
+}
+
+.part5-row2>div,
+.part5-r1-c>div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/***PART6***/
+.part6 {
+  display: flex;
+  padding: 0 10px;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.part6-col1 {
+  width: 60%;
+}
+
+.pagtination {
+  display: flex;
+  align-items: center;
+}
+
+.pagtination-col1 {
+  width: 60%;
+  display: flex;
+}
+
+.pagtination-col1>div {
+  display: inline-block;
+  height: 32px;
+  width: 32px;
+  line-height: 32px;
+  text-align: center;
+}
+
+.pagti-selected {
+  background-color: rgb(2, 35, 102);
+}
+
+.pagtination-col2 {
+  width: 40%;
+  text-align: right;
+}
+
+.part6-col2 {
+  width: 40%;
+  background-color: rgb(247, 247, 248);
+}
+
+.part6-c2-container {
+  padding: 0 10px;
+}
+
+input[type="text"] {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  font-size: 15px;
+  color: gray;
+}
+
+input[type="submit"] {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  font-size: 15px;
+  text-align: center;
+  color: white;
+  background-color: black;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+input[type="checkbox"] {
+  width: 25px;
+  height: 25px;
+}
+
+.view-all {
+  width: 90px;
+  padding: 10px;
+  color: white;
+  background-color: black;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.part6-col1,
+.part6-c2-container,
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.part6 img {
+  aspect-ratio: 8/5;
+}
+
+/*********************FOOTER*******************/
+footer {
+  padding: 0 10px 30px 10px;
+  background-color: black;
+  color: white;
+  position: relative;
+  font-size: 13px;
+}
+
+.footer-row1 {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  padding: 30px 0;
+  gap: 20px;
+  justify-content: center;
+}
+
+.footer-r1-c2 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.footer-r1-c2>div {
+  padding: 5px;
+  background-color: white;
+  color: black;
+}
+
+.footer-row2 {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-row2 a {
+  text-decoration: none;
+  color: white;
+}
+
+.footer-row3 {
+  padding: 30px 0px;
+  display: flex;
+  gap: 20px;
+}
+
+.footer-r3-c1 {
+  width: 27%;
+}
+
+.footer-r3-c2 {
+  width: 19%;
+}
+
+.footer-row4 {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.return-top-page {
+  background-color: rgb(40, 118, 235);
+  height: 32px;
+  width: 32px;
+  line-height: 32px;
+  text-align: center;
+  position: absolute;
+  bottom: 30px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.return-top-page a {
+  color: white;
+  text-decoration: none;
+}
+
+/*********************RESPONSIVE*******************/
+@media screen and (max-width: 600px) {
+  .my-page {
+    padding: 0;
+  }
+
+  img {
+    aspect-ratio: 3/2;
+  }
+
+  .topbar,
+  .navbar {
+    display: none;
+  }
+
+  .mobile-nav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  main {
+    padding: 0 30px;
+  }
+
+  .part1,
+  .part3,
+  .part3-col2,
+  .part3-c1-r2,
+  .part4,
+  .part4-c1-r1,
+  .part4-c1-r2,
+  .part5-row1,
+  .part5-row2,
+  .part5-r1-c,
+  .part6,
+  .footer-row3 {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .part1-col1,
+  .part1-col2,
+  .part1-col3,
+  .part3-col1,
+  .part3-col2,
+  .part3-col2>div,
+  .part3-c1-r2>div,
+  .part4-col1,
+  .part4-col2,
+  .part4-c1-r1>div,
+  .part4-c1-r2>div,
+  .part5-r1-c,
+  .part5-row2>div,
+  .part5-r1-c>div,
+  .part6-col1,
+  .part6-col2,
+  .footer-r3-c1,
+  .footer-r3-c2 {
+    width: 100%;
+  }
+
+  .part1-col2 img,
+  .part5-r1-c img {
+    aspect-ratio: 7/6;
+  }
+
+  .part5-r1-c>div:nth-child(2) {
+    order: -1;
+  }
+
+  .part5-row3 {
+    width: 50%;
+  }
+
+  .part6-c2-container {
+    padding-top: 20px;
+  }
+
+  .footer-row2 {
+    width: 80%;
+  }
+  
+  .footer-r3-c1,
+  .footer-r3-c2 {
+    padding: 0 30px;
+  }
+}

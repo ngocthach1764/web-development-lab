@@ -1,0 +1,10 @@
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.7;
+}
+
+.list-group li:hover {
+  background-color: #f8f9fa;
+  cursor: pointer;
+}
